@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "lion",
+    "price": 100000
+  },
+  {
+    "id": 2,
+    "name": "tiger",
+    "price": 120000
+  },
+  {
+    "id": 3,
+    "name": "bear",
+    "price": 150000
+  }
+]

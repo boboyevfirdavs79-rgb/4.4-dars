@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Jinoyat va jazo",
+        "price": 12300
+    },
+    {
+        "id": 2,
+        "name": "sherlock holms",
+        "price": 10000
+    },
+    {
+        "id": 3,
+        "name": "Alchemist",
+        "price": 15000
+    }
+]
